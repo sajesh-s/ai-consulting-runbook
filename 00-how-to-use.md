@@ -25,6 +25,8 @@ Every entry has a **Source** line (course week/day, project, or article) so I ca
 5. Update [`course-log.md`](course-log.md) and clear the inbox.
 6. Commit: `git commit -m "runbook: week N"`
 
+Shortcut: in Claude Code, say "do the runbook update" and the [runbook-weekly-update](skills/runbook-weekly-update/SKILL.md) skill runs these steps for you.
+
 ## Status labels
 
 Put one at the top of each entry:

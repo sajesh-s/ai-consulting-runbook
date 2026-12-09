@@ -1,0 +1,13 @@
+{
+  "skill": "runbook-weekly-update",
+  "note": "Run each prompt in a fresh session inside the runbook repo and check whether the skill loads.",
+  "cases": [
+    {"prompt": "It's Friday, let's do the runbook update.", "should_trigger": true},
+    {"prompt": "Process my inbox for the runbook.", "should_trigger": true},
+    {"prompt": "Here are today's lesson notes on RAG, add the key takeaways to my handbook.", "should_trigger": true},
+    {"prompt": "Update the discovery checklist in my runbook with today's notes.", "should_trigger": true},
+    {"prompt": "What does my runbook say about choosing evaluation metrics?", "should_trigger": false},
+    {"prompt": "Write a README for my whisper lab repo.", "should_trigger": false},
+    {"prompt": "A client wants to use AI for appointment calls, where do I start?", "should_trigger": false}
+  ]
+}

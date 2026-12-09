@@ -43,6 +43,12 @@ Start with [00-how-to-use.md](00-how-to-use.md).
 **Case studies**
 - [AI product-listing generator](case-studies/product-listing-generator.md)
 
+## Skills
+
+The runbook's repeatable procedures are also packaged as agent skills for Claude Code, Codex and the Claude app: see [`skills/`](skills/).
+- [ai-discovery-intake](skills/ai-discovery-intake/SKILL.md) — first client conversation → one-page problem statement
+- [runbook-weekly-update](skills/runbook-weekly-update/SKILL.md) — the Friday routine, automated
+
 ## Code
 
 All lab repos are indexed in [`code/README.md`](code/README.md), with links from each entry. Small snippets live in [`code/`](code/).

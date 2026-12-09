@@ -1,0 +1,14 @@
+{
+  "skill": "ai-discovery-intake",
+  "note": "Run each prompt in a fresh session and check whether the skill loads. Tune the description until all pass.",
+  "cases": [
+    {"prompt": "A dental clinic wants to use AI to handle appointment calls. Where do I start?", "should_trigger": true},
+    {"prompt": "Here are my notes from today's call with a logistics company, can you write up what they need?", "should_trigger": true},
+    {"prompt": "Is automatic invoice matching a good use case for AI for a 20-person accounting firm?", "should_trigger": true},
+    {"prompt": "My friend's webshop gets 200 support emails a day, should we build something for that?", "should_trigger": true},
+    {"prompt": "Which vector database should I use for the RAG pipeline we already scoped?", "should_trigger": false},
+    {"prompt": "Estimate the monthly token cost for 50,000 calls with 2,000 tokens each.", "should_trigger": false},
+    {"prompt": "Explain the difference between RAG and fine-tuning.", "should_trigger": false},
+    {"prompt": "Update the discovery checklist in my runbook with today's notes.", "should_trigger": false}
+  ]
+}
