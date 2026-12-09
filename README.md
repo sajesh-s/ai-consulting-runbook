@@ -31,6 +31,7 @@ Start with [00-how-to-use.md](00-how-to-use.md).
 - [Classic ML model selection](02-solution-design/classic-ml-model-selection.md)
 - [Evaluation metrics](02-solution-design/evaluation-metrics.md)
 - [LLM architectures (transformers & beyond)](02-solution-design/llm-architectures.md)
+- [Cost estimation for Gen AI](02-solution-design/cost-estimation.md)
 
 **Build**
 - [Calling LLM APIs from Python](03-build/calling-llm-apis.md)
@@ -39,6 +40,14 @@ Start with [00-how-to-use.md](00-how-to-use.md).
 - [Speech-to-text](03-build/speech-to-text.md) · [Text-to-speech](03-build/text-to-speech.md)
 - [Production-ready Python](03-build/production-ready-python.md)
 - [AI-assisted development](03-build/ai-assisted-development.md)
+- [Agent skills](03-build/agent-skills.md)
+
+**Deploy & operate**
+- [Risk register](04-deploy-and-operate/risk-register.md)
+
+**Client delivery**
+- [Scoping and change control](05-client-delivery/scoping-and-change-control.md)
+- [Project management basics](05-client-delivery/project-management-basics.md)
 
 **Case studies**
 - [AI product-listing generator](case-studies/product-listing-generator.md)
@@ -48,6 +57,7 @@ Start with [00-how-to-use.md](00-how-to-use.md).
 The runbook's repeatable procedures are also packaged as agent skills for Claude Code, Codex and the Claude app: see [`skills/`](skills/).
 - [ai-discovery-intake](skills/ai-discovery-intake/SKILL.md) — first client conversation → one-page problem statement
 - [runbook-weekly-update](skills/runbook-weekly-update/SKILL.md) — the Friday routine, automated
+- Learning: [post-task-retro](skills/post-task-retro/SKILL.md), [error-autopsy](skills/error-autopsy/SKILL.md), [weekly-skill-review](skills/weekly-skill-review/SKILL.md)
 
 ## Code
 

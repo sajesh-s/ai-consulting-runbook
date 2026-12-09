@@ -2,9 +2,15 @@
 
 > Copy of `01-discovery/problem-breakdown-checklist.md` in the runbook. Keep the two in sync.
 
-`Status: draft` · **Source:** Ironhack Week 1, Day 1 (1 Dec 2026), expanded with follow-up questions · **Last updated:** 2026-12-08
+`Status: draft` · **Source:** Ironhack Week 1, Day 1 (1 Dec 2026), expanded with follow-up questions; project check and stakeholders from Week 2, Day 3 (9 Dec 2026) · **Last updated:** 2026-12-09
 
 **Use it:** in the first client conversation, before proposing any solution. Break the problem down to its core.
+
+## 0. Is it actually a project?
+All seven must be yes, otherwise it's operations, a one-off task, or not ready to scope:
+- [ ] Defined goal · limited resources · interdisciplinary · someone responsible for the results
+- [ ] Complex · novel · defined start and end
+- [ ] Which outside factors matter? (PESTLE: political, economic, sociological, technological, legal, ecological)
 
 ## 1. Was this problem solved before?
 - [ ] Is there an off-the-shelf tool/SaaS that already does this? (Buy vs build)
@@ -34,5 +40,16 @@
 - [ ] Change management: who will use it, and do they trust it?
 - [ ] Existing policies on data, privacy, tool usage
 
+## 6. Who are the stakeholders?
+Place each person or group by influence (x) and how much they're affected (y):
+| Quadrant | Position | Involve them as |
+|---|---|---|
+| I | High influence, highly affected | Steering committee or project team |
+| II | High influence, less affected | Core team members |
+| III | Low influence, highly affected (often end users) | Advisory panel; regular, proactive updates |
+| IV | Low influence, less affected | Summarised updates when relevant |
+
+→ Next: [Cost estimation](https://github.com/sajesh-s/ai-consulting-runbook/blob/main/02-solution-design/cost-estimation.md) · [Risk register](https://github.com/sajesh-s/ai-consulting-runbook/blob/main/04-deploy-and-operate/risk-register.md)
+
 ## Output
-A one-page problem statement: the problem, the type of solution, the risk level, the scale target, and the organisation's AI maturity. This becomes the first section of the proposal.
+A one-page problem statement: the problem, the type of solution, the risk level, the scale target, the organisation's AI maturity, and the stakeholder map. This becomes the first section of the proposal.

@@ -16,11 +16,11 @@ Maps each day of the course to its lab repo and the runbook entries it produced.
 |---|---|---|---|
 | D1 | Prompt engineering | [prompt-engineering](https://github.com/sajesh-s/ironhack-w2-d1-lab-prompt-engineering/tree/lab-prompt-engineering) (M2.01) | [Prompt engineering](03-build/prompt-engineering.md), [Troubleshooting](03-build/prompt-troubleshooting.md) |
 | D2 | AI automations — Python for low code | [python-low-code](https://github.com/sajesh-s/ironhack-w2-d2-lab-python-low-code/tree/refactor-product-generator) (M2.02) | [Production-ready Python](03-build/production-ready-python.md), [AI-assisted development](03-build/ai-assisted-development.md), [Case study](case-studies/product-listing-generator.md) |
-| D3 | | | |
+| D3 | Project management for AI; agent skills | [learning-environment-skills](https://github.com/sajesh-s/ironhack-w2-d3-lab-learning-environment-skills/tree/lab-submission) (reflection skills) | [Cost estimation](02-solution-design/cost-estimation.md), [Risk register](04-deploy-and-operate/risk-register.md), [Scoping & change control](05-client-delivery/scoping-and-change-control.md), [PM basics](05-client-delivery/project-management-basics.md), [Agent skills](03-build/agent-skills.md), [Discovery checklist](01-discovery/problem-breakdown-checklist.md) (updated), [Skills](skills/) |
 | D4 | | | |
 | D5 | | | |
 
 ## Week 3 (14 – 18 Dec) — RAG, ReAct / agents (planned)
 
-## Weeks 4–11
+## Weeks 4–9 (4 Jan – 12 Feb, after the holiday break 19 Dec – 3 Jan)
 _To fill in as the course goes._

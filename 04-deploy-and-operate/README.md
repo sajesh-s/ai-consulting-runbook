@@ -2,6 +2,9 @@
 
 How to run an AI solution safely in production and hand it over.
 
+## Entries
+- [Risk register for AI projects](risk-register.md)
+
 ## Planned entries
 - [ ] Security & prompt-injection defences
 - [ ] Data privacy, GDPR and the EU AI Act — risk categories in practice

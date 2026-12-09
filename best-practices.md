@@ -6,6 +6,8 @@ One line each. Link to the full entry where there is one.
 - Ask "was this solved before?" first — buy beats build, and non-AI fixes beat AI. → [checklist](01-discovery/problem-breakdown-checklist.md)
 - Size the failure cost before choosing the solution; high stakes = human in the loop.
 - First-time AI organisations: start small and ship a visible win.
+- Run the 7-point project check first; if any answer is no, it's not a project yet. → [checklist](01-discovery/problem-breakdown-checklist.md)
+- Map stakeholders by influence and how affected they are; end users are often low influence but highly affected.
 - For audio projects, ask about speakers, languages, jargon and recording quality up front. → [STT](03-build/speech-to-text.md)
 
 ## Solution design
@@ -17,6 +19,8 @@ One line each. Link to the full entry where there is one.
 - Frontier APIs for hard reasoning; hybrid/open models for volume, latency, long docs or self-hosting. → [architectures](02-solution-design/llm-architectures.md)
 - Privacy requirements decide the hosting option, not the other way round.
 - Voice cloning needs written consent — always. → [TTS](03-build/text-to-speech.md)
+- Quote with a cost model at 1×, 10× and 100× usage, input and output tokens priced separately. → [cost estimation](02-solution-design/cost-estimation.md)
+- Ring-fence budget for evaluation, ops and guardrails; never let them be what's left over.
 
 ## Build
 - Prototype in a playground, then move to code. → [Calling LLM APIs](03-build/calling-llm-apis.md)
@@ -38,7 +42,16 @@ One line each. Link to the full entry where there is one.
 - Version prompts in Git like code.
 - Anything that reads untrusted content needs a prompt-injection defence.
 - One goal per AI chat; review each increment before the next. → [AI-assisted development](03-build/ai-assisted-development.md)
+- Turn any workflow done twice into a skill; one job per skill, with a "Not for…" line in the description. → [agent skills](03-build/agent-skills.md)
+- Test skills with should-load *and* should-not-load phrases in a fresh session.
 
 ## Operate
-- Know the cost per request at 10x and 100x before going live.
+- Know the cost per request at 10x and 100x before going live, and set cost alerts.
+- Keep a risk register (probability × impact, one strategy each) and review it at kickoff, build and production. → [risk register](04-deploy-and-operate/risk-register.md)
+- A cost spike can mean success or a loop — alert on it and check which.
 - Decide who maintains it after handover — before you build it.
+
+## Client delivery
+- Write Definition of Done as measurable eval thresholds the client signs. → [scoping](05-client-delivery/scoping-and-change-control.md)
+- Every change request gets assessed; not every one gets built.
+- Track Gen AI progress by eval results, not tasks completed.
