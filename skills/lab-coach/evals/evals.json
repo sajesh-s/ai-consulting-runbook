@@ -1,0 +1,11 @@
+{
+  "skill": "lab-coach",
+  "cases": [
+    {"prompt": "I have still not completed my scikit-learn lab, can you help?", "should_trigger": true},
+    {"prompt": "https://github.com/sajesh-s/ironhack-day5-lab-whisper-stt here's today's lab", "should_trigger": true},
+    {"prompt": "Here's my code for step 3 of the churn lab, does it look right?", "should_trigger": true},
+    {"prompt": "My lab is done, write the lab_proof and open the PR.", "should_trigger": false},
+    {"prompt": "Today's course materials [attached PDF]", "should_trigger": false},
+    {"prompt": "ModuleNotFoundError: No module named 'yaml' when I run my n8n helper script", "should_trigger": false}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "skill": "lecture-to-notes",
+  "cases": [
+    {"prompt": "[attached: PROJECT_MANAGEMENT_BASICS.pdf] Today's course materials", "should_trigger": true},
+    {"prompt": "Sharing today's lesson on RAG here so I can add the key takeaways later.", "should_trigger": true},
+    {"prompt": "Summarise this lecture deck into a cheat sheet.", "should_trigger": true},
+    {"prompt": "What is the Triple Constraint in project management?", "should_trigger": false},
+    {"prompt": "Help me finish the sklearn lab.", "should_trigger": false},
+    {"prompt": "It's Friday, do the runbook update.", "should_trigger": false}
+  ]
+}

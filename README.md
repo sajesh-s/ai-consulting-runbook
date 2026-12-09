@@ -57,6 +57,7 @@ Start with [00-how-to-use.md](00-how-to-use.md).
 The runbook's repeatable procedures are also packaged as agent skills for Claude Code, Codex and the Claude app: see [`skills/`](skills/).
 - [ai-discovery-intake](skills/ai-discovery-intake/SKILL.md) — first client conversation → one-page problem statement
 - [runbook-weekly-update](skills/runbook-weekly-update/SKILL.md) — the Friday routine, automated
+- Course: [lecture-to-notes](skills/lecture-to-notes/SKILL.md), [lab-coach](skills/lab-coach/SKILL.md), [lab-submit](skills/lab-submit/SKILL.md)
 - Learning: [post-task-retro](skills/post-task-retro/SKILL.md), [error-autopsy](skills/error-autopsy/SKILL.md), [weekly-skill-review](skills/weekly-skill-review/SKILL.md)
 
 ## Code

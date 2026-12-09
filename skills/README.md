@@ -9,6 +9,15 @@ Agent skills built from this runbook, following the open Agent Skills format
 | [runbook-weekly-update](runbook-weekly-update/SKILL.md) | Friday routine: sort the inbox and notes into entries, update indexes, check links, commit | [00-how-to-use.md](../00-how-to-use.md) |
 | [ai-discovery-intake](ai-discovery-intake/SKILL.md) | First client conversation: problem breakdown → one-page problem statement with a recommendation | [Problem breakdown checklist](../01-discovery/problem-breakdown-checklist.md), PM lecture W2 D3 |
 
+### Course skills (daily Ironhack loop)
+| Skill | Use it for |
+|---|---|
+| [lecture-to-notes](lecture-to-notes/SKILL.md) | Course PDF or lesson → cheat sheet (Claude project) + runbook inbox items |
+| [lab-coach](lab-coach/SKILL.md) | Working through a lab: status vs rubric, next 20-minute block, review of my code (never writes the solution) |
+| [lab-submit](lab-submit/SKILL.md) | Finished lab → readiness check (`scripts/check_lab.py`), evidence per rubric row, lab_proof.md, PR after I confirm |
+
+**Daily order:** lecture-to-notes (morning material) → lab-coach (afternoon lab) → lab-submit → post-task-retro.
+
 ### Learning skills (from Lab W2 D3, "Reflection skills")
 Master copies of the skills submitted in [ironhack-w2-d3-lab-learning-environment-skills](https://github.com/sajesh-s/ironhack-w2-d3-lab-learning-environment-skills/tree/lab-submission).
 
@@ -32,6 +41,7 @@ Master copies of the skills submitted in [ironhack-w2-d3-lab-learning-environmen
 mkdir -p ~/.claude/skills
 ln -s "$(pwd)/skills/ai-discovery-intake" ~/.claude/skills/ai-discovery-intake
 ln -s "$(pwd)/skills/runbook-weekly-update" ~/.claude/skills/runbook-weekly-update
+for s in lecture-to-notes lab-coach lab-submit; do ln -s "$(pwd)/skills/$s" ~/.claude/skills/$s; done
 ```
 The three learning skills are already installed as plain folders from the lab. To switch them to symlinks: `rm -r ~/.claude/skills/<name>` then `ln -s "$(pwd)/skills/<name>" ~/.claude/skills/<name>`.
 Run from the repo root. `runbook-weekly-update` only makes sense inside this repo.

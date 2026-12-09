@@ -1,0 +1,11 @@
+{
+  "skill": "lab-submit",
+  "cases": [
+    {"prompt": "I have completed the lab here: <branch link>. Write the lab_proof and open the PR.", "should_trigger": true},
+    {"prompt": "Is my whisper lab ready to submit?", "should_trigger": true},
+    {"prompt": "Open the pull request for today's lab.", "should_trigger": true},
+    {"prompt": "I'm stuck on step 4 of the churn lab.", "should_trigger": false},
+    {"prompt": "Summarise today's lecture slides.", "should_trigger": false},
+    {"prompt": "Push the runbook changes to main.", "should_trigger": false}
+  ]
+}
