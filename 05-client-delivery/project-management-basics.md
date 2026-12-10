@@ -1,6 +1,6 @@
 # Project management basics for AI engagements
 
-`Status: draft` · **Source:** Ironhack Week 2, Day 3 (9 Dec 2026) — Project management for AI projects · **Last updated:** 2026-12-09
+`Status: draft` · **Source:** Ironhack Week 2, Day 3 (9 Dec 2026) — Project management for AI projects · **Last updated:** 2026-12-10
 
 Reference entry: the vocabulary and models a client's project manager will expect me to know.
 
@@ -21,7 +21,7 @@ All seven must be yes: defined goal · limited resources · interdisciplinary ·
 |---|---|---|
 | Functional | Low | Separate data-eng, ML and client-relations departments |
 | Pure project | High | Dedicated team for one client's AI transformation |
-| Matrix | Shared | ML engineer on three client projects, reporting to the head of AI |
+| Matrix | Lowest (people report to their functional managers) | ML engineer on three client projects, reporting to the head of AI |
 
 ## Project files
 - **Before:** people (manager, team, steering committee, client, partners) · definition (quotation, objectives, contract terms, specs) · calendar (phases, milestones, WBS, costs, risks, resources)
@@ -53,6 +53,22 @@ Tech estimates are messy, which is why Agile exists; use the critical path to kn
 - Structure: status quo → why change → how we change it so everyone is satisfied. Or: who, what, where, when, why.
 - Mind the room (comfort, audio, formality) and the slot (first thing and last thing are harder).
 - Every message works on four levels: factual, appeal, relationship, self-revealing. Informal communication matters a lot and depends on culture.
+- Slides: clear and uncluttered. Don't overuse AI in the deck; clients notice, and the human touch is part of the message.
+
+## Feedback (with clients and the team)
+| Receiving | Giving |
+|---|---|
+| A chance to see things in a new light | First check the feedback is wanted |
+| Something to improve, not a personal attack | Describe your own experience, not what you assume they meant |
+| | Be precise and specific |
+| | Skip what can't be acted on or changed |
+
+- **Sandwich:** positive → constructive → positive.
+- **Timing:** not first thing in the morning or last thing in the day.
+- Example: "When the demo started late, I had to cut my section to five minutes" beats "you don't care about deadlines".
+
+## Managing engineers and researchers
+They focus on what to build, not on navigating the organisation, and they need autonomy. Explain why it matters · define acceptance criteria and Definition of Done clearly · remove obstacles · protect the conditions where they work best.
 
 ## Related
 - [Scoping and change control](scoping-and-change-control.md) · [Risk register](../04-deploy-and-operate/risk-register.md) · [Cost estimation](../02-solution-design/cost-estimation.md)

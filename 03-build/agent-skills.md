@@ -1,6 +1,6 @@
 # Agent skills
 
-`Status: tested` · **Source:** Ironhack Week 2, Day 3 (9 Dec 2026) — AI agent skills lesson; Lab "Reflection skills"; review of [probabl-ai/skore-skills](https://github.com/probabl-ai/skore-skills) · **Last updated:** 2026-12-09
+`Status: tested` · **Source:** Ironhack Week 2, Day 3 (9 Dec 2026) — AI agent skills lesson (morning skills session + afternoon lab, TA daily revision); Lab "Reflection skills"; review of [probabl-ai/skore-skills](https://github.com/probabl-ai/skore-skills) · **Last updated:** 2026-12-10
 
 ## Problem it solves
 Clients (and I) re-explain the same procedure to an AI assistant every time, and results vary. A skill packages that procedure once so the agent follows it the same way every time.
@@ -47,9 +47,28 @@ my-skill/
 | Claude Code, one repo | `<repo>/.claude/skills/<name>/SKILL.md` |
 | Claude app | Zip the folder → upload under Explore → Skills |
 | Claude API | Skills API, referenced by ID |
-| Codex | See developers.openai.com/codex/skills |
+| Codex, one repo (project level) | `<repo>/.agents/skills/<name>/SKILL.md` |
+| Codex, every project (user level) | User-level skills folder (see developers.openai.com/codex/skills) |
 
 Claude Code picks up a new skill as soon as `SKILL.md` is saved; no restart needed.
+
+**Codex specifics**
+- Create by hand or with Codex's built-in skill creator.
+- Trigger: automatic when the prompt matches the description, or manual by tagging the skill. Type `$` to list skills (`/` doesn't show them).
+- Install: ask the agent "install this skill". If it's blocked or stuck, create the folder and paste `SKILL.md` by hand.
+- Codex only opens when a folder is open in VS Code.
+
+**Troubleshooting order (cheapest check first)**
+1. Skill doesn't appear → restart or reload the client.
+2. Skill never used → file is exactly `SKILL.md` (capitals), in a folder with the same name as the skill's `name`, under the right skills folder.
+3. Still not used → rewrite the description, then call the skill manually to confirm the body works.
+
+## Keeping a skills library healthy
+- **10–15 skills, max 20**, improved over time. Hundreds of skills confuse the agent's routing and leave you checking its work. The same problem makes agents that write their own skills hit-and-miss for now.
+- **Verify the source before installing.** A skill can ship scripts; one from an unknown source can put malware or unwanted software on the machine. For clients: treat third-party skills like third-party code, with review and an approved list.
+- **Writing-style rules go in a skill, not in custom instructions.** A style skill like unslop has ~30 rules; in custom instructions they'd also apply when the model writes code. Add one line instead: "use the unslop skill when writing content for people to read".
+- **User level vs project level:** user level for personal workflows you want everywhere; project level for anything tied to one repo or one client, versioned with that repo.
+- Expect the first run to overshoot (the in-class fact-extractor listed every event in the text). Test, change one line, run again.
 
 ## Code
 - My skills: [`skills/`](../skills/) in this repo (install commands in its README)
@@ -64,6 +83,7 @@ Each skill has `evals/evals.json` with should/shouldn't-trigger prompts. Run eac
 - Skills installed outside the repo need proof planned up front: copy into the repo, `diff` against the installed file, record paths.
 - Check which Python runs before validating YAML (`which -a python3`); several interpreters on the PATH caused a `ModuleNotFoundError` in the lab.
 - Vendor extras (Codex `agents/openai.yaml`) aren't portable.
+- Codex sign-in asks for an API key: use the course/client key for the tool, not the key in your project's `.env`.
 
 ## Patterns worth copying (from skore-skills)
 - `TRIGGER when… / Not when… / STOP when…` lines in the description

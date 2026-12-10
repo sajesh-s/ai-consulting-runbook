@@ -44,6 +44,9 @@ One line each. Link to the full entry where there is one.
 - One goal per AI chat; review each increment before the next. → [AI-assisted development](03-build/ai-assisted-development.md)
 - Turn any workflow done twice into a skill; one job per skill, with a "Not for…" line in the description. → [agent skills](03-build/agent-skills.md)
 - Test skills with should-load *and* should-not-load phrases in a fresh session.
+- Keep 10–15 skills (max 20) and improve them; more confuses the agent. → [agent skills](03-build/agent-skills.md)
+- Only install skills from sources you trust; they can carry scripts.
+- Put style rules in a skill, not in custom instructions, so they don't apply to code.
 
 ## Operate
 - Know the cost per request at 10x and 100x before going live, and set cost alerts.
@@ -55,3 +58,5 @@ One line each. Link to the full entry where there is one.
 - Write Definition of Done as measurable eval thresholds the client signs. → [scoping](05-client-delivery/scoping-and-change-control.md)
 - Every change request gets assessed; not every one gets built.
 - Track Gen AI progress by eval results, not tasks completed.
+- In a matrix organisation the PM has the least authority; get the functional managers on side early. → [PM basics](05-client-delivery/project-management-basics.md)
+- Give feedback only when it's wanted, about your own experience, specific, and on things that can change.
